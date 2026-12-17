@@ -34,9 +34,9 @@ module tb_mux2;
         $dumpvars(0, tb_mux2);
 
         // Test 1: 8-bit mux with sel = 0 -> should output 'a'
-        a = 8'hA5;
-        b = 8'h3C;
-        sel = 1'b0;
+        a = 8'hA5;       //hA5 is 1010_0101 in hexdecimal
+        b = 8'h3C;       //h3C is 0011_1100
+        sel = 1'b0;      //binary 0
         #10;
         if (y !== 8'hA5) begin
             $display("ERROR at t=%0t: sel=0 expected 8'hA5, got %h", $time, y);
